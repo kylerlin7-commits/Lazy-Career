@@ -1,0 +1,60 @@
+% Overleaf-ready Chinese template. Compiles with the default pdfLaTeX setting.
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{CJKutf8}
+\usepackage[margin=1.35cm]{geometry}
+\usepackage{enumitem,tabularx,graphicx,xcolor,hyperref,titlesec,lastpage,fancyhdr}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\definecolor{accent}{HTML}{1F2937}
+\hypersetup{colorlinks=true,urlcolor=accent}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-3pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\newcommand{\resumeName}[1]{{\LARGE\bfseries #1}}
+\newcommand{\contact}[1]{{\small #1}}
+\newcommand{\photo}[1]{\includegraphics[width=2.8cm,height=2.8cm,keepaspectratio]{#1}}
+\newcommand{\roleline}[3]{\textbf{#1}\hfill\textbf{#2}\\[-1pt]{\small #3}}
+\newcommand{\projectline}[2]{\textbf{#1}\hfill #2}
+\newcommand{\leadlabel}[1]{\textbf{#1：}}
+\newenvironment{resumeitems}{\begin{itemize}[leftmargin=1.25em,itemsep=1pt,topsep=1pt,parsep=0pt]}{\end{itemize}}
+\begin{document}
+\begin{CJK*}{UTF8}{gbsn}
+
+% Put the summary in the header to use the space beside the larger, inset photo.
+\noindent\begin{minipage}[t]{0.74\textwidth}
+  \vspace{0pt}
+  \resumeName{姓名 / Name}\\[-1pt]
+  \contact{城市 \textbar{} 手机 \textbar{} 邮箱 \textbar{} \href{https://example.com}{作品集} \textbar{} LinkedIn}\\[3pt]
+  {\small 面向目标岗位的2--3行概述：领域、年限、最强能力与可验证影响；避免泛泛自我评价。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.20\textwidth}\centering
+  \vspace{0pt}
+  \IfFileExists{profile_photo.jpg}{\photo{profile_photo.jpg}}{}
+\end{minipage}\par
+
+\section*{工作经历 / Experience}
+\roleline{公司名称 \textbar{} 职位}{2023.07 -- 至今}{城市}
+\begin{resumeitems}
+  \item 以“业务场景 + 核心动作 + 方法机制 + 结果”写一条可面试追溯的高相关经历；若无精确数据，使用合理、可解释的约数或区间。
+  \item 第二条成果描述；改写任何仅剩一两个词的换行尾句，保持行宽均衡。
+\end{resumeitems}
+
+\roleline{上一家公司 \textbar{} 职位}{2021.07 -- 2023.06}{城市}
+\begin{resumeitems}
+  \item 选择最能证明目标 JD 核心能力的经历，不为凑篇幅罗列职责。
+\end{resumeitems}
+
+\section*{项目经历 / Selected Projects}
+\projectline{项目名称 \textbar{} 角色}{2024}
+\begin{resumeitems}
+  \item 项目背景、个人贡献、关键方法与结果。作品集链接可放在项目名后。
+\end{resumeitems}
+
+\section*{教育经历 / Education}
+\roleline{学校名称 \textbar{} 学位 \textbar{} 专业}{2017 -- 2021}{城市}
+
+\section*{技能 / Skills}
+技能类别：与 JD 高相关的工具、方法论、语言或行业知识；避免熟练度星级图。
+\end{CJK*}
+\end{document}
