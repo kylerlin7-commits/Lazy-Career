@@ -1,4 +1,0 @@
-interface:
-  display_name: "Resume Tailor"
-  short_description: "将旧简历改写为岗位匹配、可编辑的单页 LaTeX 简历"
-  default_prompt: "Use $resume-tailor to turn my old resume and target JD into a polished, ATS-readable one-page LaTeX resume."
